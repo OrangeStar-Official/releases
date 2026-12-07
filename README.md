@@ -11,10 +11,10 @@
 
 | 平台 | 最新版本 | 适用环境 | 包体大小 | SHA-256 校验值 |
 | --- | --- | --- | ---: | --- |
-| **Android** | `v0.2.78` | Android 8.0+ · ARM64 | 70,656,124 B | `5398f066e20142215cbe88a45b586b32884a66163c98dfa9e2c943c27b6dc816` |
-| **Windows** | `v0.4.71` | Windows 10/11 · x64 | 129,182,034 B | `5def8c51f290ba6f3b66edbfd425a63d49ef15005b7e044c4ddf6ed83d0cf88a` |
+| **Android** | [`v0.2.80`](https://github.com/OrangeStar-Official/releases/releases/tag/android-v0.2.80) | Android 8.0+ · ARM64 | 70,718,159 B | `0265e0825ef672a8472c370eb7b8dd3a34e2bfc180cebb0654da4934afc981c7` |
+| **Windows** | [`v0.4.75`](https://github.com/OrangeStar-Official/releases/releases/tag/windows-v0.4.75) | Windows 10/11 · x64 | 167,667,573 B | `7bb27b5a8fec8cde1c830701dfec0fb193384d4466c3d0f47dd5e184fca9521d` |
 
-> 请务必仅通过官网或客户端内置「检查更新」获取安装包，切勿在非官方群聊或第三方商店下载同名未知软件。
+> 请务必仅通过官网、本仓库官方 Releases 或客户端内置「检查更新」获取安装包，切勿在非官方群聊或第三方商店下载同名未知软件。
 
 ## 核心特性
 - **原生液态玻璃界面**：无广告、极简交互，支持浅色 / 深色双主题。
